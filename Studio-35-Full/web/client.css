@@ -1,0 +1,22 @@
+#albumTools:not([hidden]){display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:360px;margin:18px auto 0;padding:0 10px}
+#albumTools button{font-size:14px;padding:12px 14px;min-height:44px}
+#albumTools .primary{width:100%}
+.dayStrip{display:flex;overflow-x:auto;gap:8px;padding:10px 0;scroll-snap-type:x proximity}
+.dayStrip button{min-width:85px;background:#fff9ef;border:1px solid #bea180;border-radius:12px;padding:10px;color:#663d25;font-weight:700;scroll-snap-align:start}
+.dayStrip small{display:block;color:inherit;font-weight:400;font-size:12px}
+.dayStrip button:disabled{opacity:.55;text-decoration:line-through}
+.dayStrip button:focus{color:white;background:#6c4026}
+#panel.book #liveEstimate{display:block;font:600 13px Plain,Arial;color:#643819;letter-spacing:0;margin-top:3px}
+#panel:not(.book) #liveEstimate{display:none}
+.ticket{text-align:center;background:#fffcf6;border:1px dashed #b79874;padding:16px;border-radius:16px}
+.ticket img{width:min(100%,290px);margin:10px auto}
+#panel progress{width:100%;accent-color:#663d25}
+.inkGrid .inkCard{min-width:0}
+#page .line b{overflow-wrap:anywhere}
+.inkCard[hidden]{display:none}.spend input{width:auto}.spend{display:block;margin:14px 0}
+@media(prefers-reduced-motion:no-preference){
+ .inkCard.picked{animation:markInk .25s ease-out}
+ #albumTools button:active,.writingPicker button:active,.dayStrip button:active{transform:translateY(2px)}
+ .ticket img{animation:markInk .35s ease-out}
+ @keyframes markInk{from{transform:scale(.97);opacity:.7}to{transform:scale(1);opacity:1}}
+}
